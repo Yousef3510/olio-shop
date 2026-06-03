@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { Product } from "@/types/product";
-import Image from "next/image";
 
 type Props = {
     product: Product;

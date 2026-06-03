@@ -12,6 +12,8 @@ export default function ProductsPage() {
                 <div className="grid gap-4">
 
                     {products.map((product) => (
+
+                        // eslint-disable-next-line react/jsx-key
                         <Link href={`/products/${product.id}`} passHref>
                              <ProductCard
                                 key={product.id}

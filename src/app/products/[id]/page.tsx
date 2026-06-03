@@ -1,5 +1,5 @@
 import { products } from "@/data/product" ;
-
+import AddToCartButton from "@/components/AddToCartButton";
 export default async function ProductDetail({
                                                 params,
                                             }: {
@@ -28,6 +28,10 @@ export default async function ProductDetail({
 
             <p className="mt-4 text-xl font-bold">
                 € {product.price}
+            </p>
+
+            <p>
+                <AddToCartButton product={product} />
             </p>
         </main>
     );
